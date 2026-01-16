@@ -1,0 +1,5 @@
+A estrutura da aplicação é MVC(model, view, controller) separados por pastas, porém para nossa aplicação não criaremos a view, pois ela representa e é para o frontend por assim
+dizer quando você criar em (react, angular e tals)
+
+Controllers - é onde vamos "TRATAR" nossas requisições e devolver uma resposta para nossa rota, nesse caso especifico criaremos uma rota de login, ou seja uma sessão que é para 
+fazer o login, logout esses tipos se encaicham no sessioncontroller, se caso tivessemos um UserController conseguiriamos colocar o profile o dateprofile, nome, telefone, etc 

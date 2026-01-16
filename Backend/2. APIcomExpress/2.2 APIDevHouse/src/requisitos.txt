@@ -1,0 +1,13 @@
+###################################################### APLICAÇÃO DEVHOUSE ####################################################
+
+Usuário:
+1 - O usuário poderá fazer o cadastro na aplicação via e-mail e também realizar o login via e-mail;
+2 - O usuário deve poder reservar alguma casa desde que não seja suas próprias cadas ou reservar casas com status indisponível;
+3 - O usuário Poderá cancelar sua reserva há qualquer momento;
+4 - Usuário logado podera cadastrar uma nova casa, editar ou excluir suas casas quando quiser;
+5 - Casas cadastradas devem conter:
+    - Uma foto de capa
+    - Descrição
+    - Localização
+    - Preço da diária
+    - Status(Disponivel e Indisponível)

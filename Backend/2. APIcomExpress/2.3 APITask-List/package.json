@@ -1,0 +1,31 @@
+{
+  "name": "3.apitask-list",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "scripts": {
+    "dev": "nodemon src/server.js"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.21.0",
+    "eslint": "^9.21.0",
+    "globals": "^16.0.0",
+    "nodemon": "^3.1.9",
+    "sequelize-cli": "^6.6.2",
+    "sucrase": "^3.35.0"
+  },
+  "dependencies": {
+    "-": "^0.0.1",
+    "D": "^1.0.0",
+    "bcrypt": "^5.1.1",
+    "eslint-config-prettier": "^10.0.2",
+    "eslint-plugin-prettier": "^5.2.3",
+    "express": "^4.21.2",
+    "js": "^0.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.12.0",
+    "prettier": "^3.5.2",
+    "sequelize": "^6.37.5",
+    "yup": "^1.6.1"
+  }
+}

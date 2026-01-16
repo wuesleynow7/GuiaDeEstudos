@@ -1,0 +1,10 @@
+// esse arquivo vai servir para falar para o sequelize onde fica o banco de dados, onde será o arquivo de execução, onde ficara a pasta de migration, onde ficara todos nossos arquivos
+// para ele se localizar, ele tambem só entende a forma antiga de se importar no javascript, entao nao conseguimos usar o import/export
+
+const { resolve } = require('path');
+
+module.exports = {
+  config: resolve(__dirname, 'src', 'config', 'database.js'),// isso é para ele se localizar onde fica a raiz do nosso projeto
+  'migrations-path': resolve(__dirname, 'src', 'database', 'migrations'),
+  'seeders-path': resolve(__dirname, 'src', 'database', 'seeds'),
+};

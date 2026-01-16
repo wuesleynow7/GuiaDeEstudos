@@ -1,0 +1,12 @@
+########################## REQUISITOS API Task-List ################################
+
+O Usuário pode:
+- cadastrar (nome, email, senha)
+- alterar (nome, email, senha)
+- deve (fazer login com email e senha)
+- cadastrar tarefas
+- concluir tarefas
+- excluir tarefas não concluidas
+
+
+Nesse projeto será usado módulos mais completos de cadastro com senha e autenticação com senha, criptografia com senha 

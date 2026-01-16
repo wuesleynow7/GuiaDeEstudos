@@ -1,0 +1,3 @@
+depois de criado o nosso model e nossa tabela precisamos carregar e conectar o banco de dados com a nossa aplicação, o que de fato fizemos foi:
+criarmos uma migrations(20250304123710-create-users) e configuramos config(database.js) agora precisamos criar a conexção com o banco e carregar 
+todos os models que tivermos 

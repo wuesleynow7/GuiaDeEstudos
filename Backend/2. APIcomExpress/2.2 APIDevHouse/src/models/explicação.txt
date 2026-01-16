@@ -1,0 +1,3 @@
+A estrutura da aplicação é MVC(model, view, controller)
+
+Model - representa uma tabela no banco um schema na nossa aplicação, nesse caso especifico criamos uma tabela de usuário

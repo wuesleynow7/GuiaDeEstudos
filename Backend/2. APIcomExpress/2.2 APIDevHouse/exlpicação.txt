@@ -1,0 +1,2 @@
+tivemos de criar um arquivo nodemon.js para poder usa-lo, ele vai procurar todos os arquivos .js e vai registrar  "node -r sucrase/register", basicamente toda vez que ele executar 
+ele vai no modulo sucrase e achar esse register 
